@@ -32,3 +32,9 @@ Thumbs.db
 /test-results/
 /coverage/
 .lighthouseci/
+
+# local planning notes
+.planning/
+CLAUDE.md
+.claude/
+tasks/*.md
